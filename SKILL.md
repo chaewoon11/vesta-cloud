@@ -4,9 +4,9 @@ description: >
   Draw crystal structures and 3D grid data with the real VESTA program on a Linux machine without a
   screen, such as a Claude cloud container: unit cells and supercells, polaron and exciton wavefunctions,
   Wannier functions, electron density, difference density and colour-mapped cuts, as PNG images. Use when
-  the user asks to "draw / render / plot with VESTA", has a .cif, POSCAR, .xsf, .cube, CHGCAR or .vesta
-  file to turn into a figure, or says "VESTA로 그려줘", "구조 그려줘", "파동함수 그려줘", "폴라론 / 엑시톤 그림",
-  "와니어 함수 그림", "전자 밀도 그려줘", "차분 밀도", "isosurface 그려줘".
+  the user asks, in any language, to "draw / render / plot with VESTA", to draw a crystal structure,
+  wavefunction, isosurface or density, or has a .cif, POSCAR, .xsf, .cube, CHGCAR or .vesta file to turn
+  into a figure.
 ---
 
 # VESTA without a screen

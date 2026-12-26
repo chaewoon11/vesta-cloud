@@ -4,9 +4,11 @@ A [Claude Code](https://code.claude.com/docs/en/skills) skill that draws crystal
 [VESTA](https://jp-minerals.org/vesta/en/) program on a Linux machine without a screen, such as a cloud container.
 It starts VESTA on a virtual display, edits VESTA's own `.vesta` settings and exports PNG images.
 
-| structure | polaron | difference density |
-|---|---|---|
-| ![](cookbook/examples/structure-sns2-tilt.png) | ![](cookbook/examples/polaron-sns2-top.png) | ![](cookbook/examples/density-hbn-diff-tilt.png) |
+| structure | polaron |
+|---|---|
+| ![](cookbook/examples/structure-sns2-tilt.png) | ![](cookbook/examples/polaron-sns2-top.png) |
+| **exciton** (electron density for a fixed hole) | **difference density** (crystal minus free atoms) |
+| ![](cookbook/examples/exciton-hbn-tilt.png) | ![](cookbook/examples/density-hbn-diff-tilt.png) |
 
 ## Install
 
