@@ -1,0 +1,48 @@
+&control
+    calculation     = 'vc-relax'
+    prefix          = 'sns2'
+    restart_mode    = 'from_scratch'
+    pseudo_dir      = '../pseudo/'
+    outdir          = './'
+    verbosity       = 'low'
+    forc_conv_thr   = 3.889578909739066e-05
+/
+&system
+    ibrav           = 0
+    nat             = 3
+    ntyp            = 2
+    ecutwfc         = 114
+    assume_isolated = '2D'
+    occupations     = 'fixed'
+/
+&electrons
+    diagonalization = 'david'
+    mixing_beta     = 0.3
+    electron_maxstep = 200
+    conv_thr        = 1.0d-12
+/
+&ions
+    ion_dynamics = 'bfgs'
+/
+&cell
+    cell_dofree    = '2Dxy'
+    press          = 0.0d0
+    press_conv_thr = 0.01d0
+/
+
+ATOMIC_SPECIES
+  Sn  118.71  Sn.upf
+  S   32.065  S.upf
+
+CELL_PARAMETERS angstrom
+   3.681350651   0.000000000   0.000000000
+  -1.840675325   3.188144434   0.000000000
+   0.000000000   0.000000000  20.000000000
+
+ATOMIC_POSITIONS crystal
+Sn              -0.0000000000       -0.0000000000        0.0000000000
+S                0.3333333160        0.6666666321        0.0742388472
+S                0.6666666840        0.3333333679       -0.0742388472
+
+K_POINTS automatic
+12 12 1 0 0 0
