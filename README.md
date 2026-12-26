@@ -6,28 +6,31 @@ It starts VESTA on a virtual display, edits VESTA's own `.vesta` settings and ex
 
 | structure | polaron |
 |---|---|
-| ![](cookbook/examples/structure-sns2-tilt.png) | ![](cookbook/examples/polaron-sns2-top.png) |
+| ![](vesta-cloud/cookbook/examples/structure-sns2-tilt.png) | ![](vesta-cloud/cookbook/examples/polaron-sns2-top.png) |
 | **exciton** (electron density for a fixed hole) | **difference density** (crystal minus free atoms) |
-| ![](cookbook/examples/exciton-hbn-tilt.png) | ![](cookbook/examples/density-hbn-diff-tilt.png) |
+| ![](vesta-cloud/cookbook/examples/exciton-hbn-tilt.png) | ![](vesta-cloud/cookbook/examples/density-hbn-diff-tilt.png) |
 
 ## Install
 
 Needs Ubuntu or Debian on x86_64, Python 3, numpy and Pillow.
 
 ```
-git clone https://github.com/chaewoon11/vesta-cloud ~/.claude/skills/vesta-cloud
+git clone https://github.com/chaewoon11/vesta-cloud
+mkdir -p ~/.claude/skills && cp -r vesta-cloud/vesta-cloud ~/.claude/skills/
 bash ~/.claude/skills/vesta-cloud/scripts/setup.sh      # system libraries and VESTA 3.5.8 from the official site
 ```
 
-For one project only, clone into `<project>/.claude/skills/vesta-cloud` instead.
+The skill is the inner `vesta-cloud/` folder. For one project only, copy it into `<project>/.claude/skills/` instead.
 
 ## Use
 
-Ask Claude, for example "draw this POSCAR with VESTA, top and side view", or run the scripts yourself from the skill folder:
+Ask Claude, for example "draw this POSCAR with VESTA, top and side view", or run the scripts yourself from the inner `vesta-cloud/` folder:
 
 ```
 python3 scripts/render.py cookbook/examples/sns2.cif fig/sns2 --range 0:3,0:3,0:1 --view top,side,tilt --cell --trim
 ```
+
+Inside `vesta-cloud/`:
 
 - `SKILL.md`: the instructions Claude reads, and a table of common errors
 - `cookbook/`: one page each for structures, polarons, excitons, Wannier functions and densities
